@@ -5,6 +5,6 @@ Participez :
 * aux [cartes collaboratives](https://framacarte.org/fr/user/D%C3%A9batPublic3%C3%A8melignedem%C3%A9t/)
 
 Suivre le débat sur :
-* [Le site dédié](http://metroligne3toulouse.debatpublic.fr/)
+* [Le forum](https://forum.metroligne3toulouse.fr/)
 * [Facebook](https://www.facebook.com/DebatPublic.MetroLigne3Toulouse/)
 * [Twitter](https://twitter.com/MetroL3_debat)
